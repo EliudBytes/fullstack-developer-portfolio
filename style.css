@@ -1,0 +1,98 @@
+:root{--bg:#f9f9f9;--text:#333;--accent:#0077ff;}
+html,body{height:100%;margin:0;}
+body{display:flex;flex-direction:column;font-family:Arial;background:var(--bg);color:var(--text);}
+main{flex:1;display:flex;flex-direction:column;}
+nav{display:flex;justify-content:space-between;align-items:center;background:var(--accent);padding:.5rem 1rem;color:#fff;}
+nav ul.nav-links{list-style:none;display:flex;gap:1rem;margin:0;padding:0;}
+nav a,nav button{color:#fff;text-decoration:none;font-weight:bold;background:none;border:none;cursor:pointer;}
+#coffee-btn{background:#25D366;padding:.3rem .7rem;border-radius:5px;} /* WhatsApp green */
+.hamburger{display:none;background:none;border:none;color:#fff;font-size:1.5rem;cursor:pointer;}
+@media(max-width:768px){
+  nav ul.nav-links{flex-direction:column;display:none;background:var(--accent);position:absolute;top:3rem;right:0;width:200px;}
+  nav ul.nav-links.show{display:flex;}
+  .hamburger{display:block;}
+}
+.hero{height:70vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:linear-gradient(135deg,#0077ff,#3cff00);color:#fff;}
+.hero h1{font-size:2.5rem;}
+.highlight{color:#ffdd00;}
+.cta{padding:.7rem 1.5rem;background:#ffdd00;color:#333;border-radius:20px;text-decoration:none;}
+section{padding:2rem;border-bottom:1px solid #ddd;display:none;}
+section:first-of-type{display:block;}
+h2{color:var(--accent);}
+form{display:flex;flex-direction:column;gap:.5rem;}
+form input,form textarea,form button{padding:.7rem;border:1px solid #ccc;border-radius:5px;}
+form button{background:var(--accent);color:#fff;cursor:pointer;}
+footer{text-align:center;padding:1rem;background:#eaeaea;margin-top:auto;}
+.update-card{border:1px solid #ccc;padding:1rem;border-radius:8px;background:#fff;}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;}
+.cert-card{border:1px solid #ccc;padding:1rem;border-radius:8px;background:#fff;text-align:center;}
+.cert-card a{display:inline-block;margin-top:.5rem;padding:.5rem 1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;}
+
+/* Profile photo styling */
+.profile-photo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;   /* circular */
+  object-fit: cover;
+  margin-bottom: 1rem;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  animation: fadeIn 1.2s ease-in-out;
+}
+@media (max-width: 600px) {
+  .profile-photo {
+    width: 200px;
+    height: 200px;
+  }
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Social media links in hero */
+.social-links {
+  margin-top: 1rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+.social-links a {
+  text-decoration: none;
+  color: #fff; /* white on hero background */
+  font-weight: bold;
+  background: rgba(0,0,0,0.3);
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+.social-links a:hover {
+  background: rgba(0,0,0,0.6);
+}
+
+/* Contact form feedback message */
+#form-message {
+  margin-top: 1rem;
+  font-weight: bold;
+  color: green;
+}
+
+/* CV download button */
+.cv-download {
+  margin-top: 1rem;
+  text-align: center;
+}
+.cv-download .cta {
+  padding: .7rem 1.5rem;
+  background: #ffdd00;
+  color: #333;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+.cv-download .cta:hover {
+  background: #ffc107;
+}
